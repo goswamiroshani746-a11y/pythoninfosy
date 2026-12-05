@@ -27,3 +27,7 @@ print("Subjects:", subjects)
 print("Skills:", skills)
 print("Student Details:", student_details)
 print("Unique Numbers:", unique_numbers)
+# assigner  operator
+x=10
+y= 6+x
+print(y)
